@@ -898,7 +898,6 @@ function openCatalog() {
   draft = null;
   $('#itemForm').innerHTML = `<h2>Adicionar item</h2><div class="catalog">${Object.entries(CATALOG).map(([k, { item, icon }]) =>
     `<button type="button" data-fix="${k}">${icon}<b>${item.name}</b><small>${Data.TYPES[item.type]}</small></button>`).join('')}</div>
-    <small>Ícones de game-icons.net (CC BY 3.0)</small>
     <div class="row" style="justify-content:flex-end"><button type="button" class="btn" id="cancel">Cancelar</button></div>`;
   $('#dialog').showModal();
 }
